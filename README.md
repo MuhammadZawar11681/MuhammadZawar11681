@@ -69,14 +69,16 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| 🤖 [AI-ToolKit](https://github.com/MuhammadZawar11681/AI-ToolKit) | Final Year Project (grade A): all-in-one AI web app for content generation, text-to-speech, speech-to-text, text-to-image and text-to-video | React · Node.js · Express · MongoDB · LangChain · Hugging Face |
-| 📝 [Blog_App_NextJS](https://github.com/MuhammadZawar11681/Blog_App_NextJS) | Full-featured blog application built with Next.js | Next.js · React |
-| 🎨 [Image-Generator-OpenAi-Api](https://github.com/MuhammadZawar11681/Image-Generator-OpenAi-Api) | Generates images from text prompts using the OpenAI API | JavaScript · OpenAI API |
-| 📬 [PostBook-React-MUI](https://github.com/MuhammadZawar11681/PostBook-React-MUI) | Social post app with a clean Material UI interface | React · Material UI |
-| 🧑‍💼 [Personal Profile Generator](ADD LINK HERE) | .NET console app that builds a formatted personal profile | C# · .NET |
-| 🎯 [Number Guessing Game](ADD LINK HERE) | Interactive guessing game written in C# | C# · .NET |
+| 🧾 [HYSABAT ERP](https://hysabat.com/en) | Multi-tenant SaaS ERP (Sales, Purchases, Inventory, HR, Finance, POS, ZATCA e-invoicing) with English/Arabic RTL. Top frontend contributor: 2,300+ commits, 300k+ lines | React · GraphQL (Apollo) · Zustand · Ant Design · Tailwind · Vite |
+| 🎓 [KIU University Platform](https://en-site.kiu.org/) | Multilingual university website in 5 languages (incl. Arabic & Urdu RTL), content served by a headless CMS | React 19 · Vite · Tailwind CSS · React Query · react-intl |
+| 🤖 [AI-ToolKit] | Final Year Project (grade A): all-in-one AI web app for content generation, text-to-speech, speech-to-text, text-to-image and text-to-video | React · Node.js · Express · MongoDB · LangChain · Hugging Face |
+| 📝 [Blog_App_NextJS] | Full-featured blog application built with Next.js | Next.js · React |
+| 🎨 [Image-Generator-OpenAi-Api] | Generates images from text prompts using the OpenAI API | JavaScript · OpenAI API |
+| 📬 [PostBook-React-MUI] | Social post app with a clean Material UI interface | React · Material UI |
 
 </div>
+
+<p align="center"><sub>HYSABAT and KIU are professional projects built at JMM Technologies. Links go to the live products; source code is private.</sub></p>
 
 ---
 
